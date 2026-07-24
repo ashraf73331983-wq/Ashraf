@@ -1,0 +1,6 @@
+{
+  "name": "الطبيب الذكي | Smart Doctor AI",
+  "description": "تطبيق طبي ذكي متكامل يخدم المرضى والأطباء مع تحليل الأعراض بالذكاء الاصطناعي، المساعد الطبي، قراءة التحاليل، الروشتة الطبية، والإسعافات الأولية - إعداد د. أشرف عارف",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
